@@ -1,0 +1,57 @@
+
+:root {
+  color-scheme: dark;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  background: #000;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+#w {
+  position: relative;
+}
+
+canvas {
+  display: block;
+  background: #000;
+  cursor: grab;
+  touch-action: none;
+}
+
+#cap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 46%;
+  text-align: center;
+  color: #fff;
+  font-family: 'Oswald', 'Arial Narrow', sans-serif;
+  font-weight: 300;
+  line-height: 1.25;
+  pointer-events: none;
+  text-shadow: 0 0 8px #000;
+}
+
+#hint {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 2%;
+  text-align: center;
+  color: #fff6;
+  font: 12px sans-serif;
+  pointer-events: none;
+}
